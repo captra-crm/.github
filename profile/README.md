@@ -35,7 +35,7 @@ Creemos que un CRM no debería ser lento, caro ni complicado. Captra es:
 |:--|:--|
 | 🏠 **Sitio web** | [captracrm.com](https://captracrm.com) |
 | 🔐 **App** | [app.captracrm.com](https://app.captracrm.com) |
-| ✉️ **Contacto** | A través de [captracrm.com](https://captracrm.com) |
+| ✉️ **Contacto** | [hola@captracrm.com](mailto:hola@captracrm.com) |
 
 ---
 
