@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Captra">
+  <rect width="512" height="512" rx="112" fill="#d7003a"/>
+  <path
+    d="M 360.43 181.61 A 120.83 120.83 0 1 0 360.43 330.39"
+    stroke="#fafafa"
+    stroke-width="57.34"
+    stroke-linecap="round"
+  />
+</svg>
